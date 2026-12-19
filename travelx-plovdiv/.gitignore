@@ -1,0 +1,68 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Local environment overrides (.env and .env.production only hold the
+# public base path and are part of the project)
+.env.local
+.env.*.local
+
+# Test output, screenshots and browser profiles
+test-results/
+playwright-report/
+coverage/
+shots*/
+*-profile/
+.chrome-profile/
+*.tmp
+.tmp/
+.cache/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Never in the repository: production data, backups, credentials
+*.txpvbak
+*.sqlite
+*.sqlite3
+*.db
+*.sql
+*.sql.gz
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.pem
+*.key
+*.p12
+*.pfx
+wp-config*.php
+.env.*.secret
+secrets/
+backups/
+exports/
+
+# Test output of the PHP tests (the published copy of the site, temporary folders)
+backend/test/php/plovdiv/
+backend/test/php/plovdiv.tmp-*
+
+# Local tool settings
+.claude/

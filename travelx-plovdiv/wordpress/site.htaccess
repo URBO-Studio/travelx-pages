@@ -1,0 +1,27 @@
+# TravelX Plovdiv — static page, served by LiteSpeed without touching WordPress.
+# Published as /plovdiv/.htaccess (scripts/build-wordpress-package.mjs copies it to site/.htaccess).
+DirectoryIndex index.html
+
+# no folder listings (static/ and assets/ have no index page)
+Options -Indexes
+
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+</IfModule>
+
+<IfModule mod_headers.c>
+  # the pages themselves: always revalidate, so a new version shows up immediately
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  # images: a month (rename a file if you replace it and need it to change sooner)
+  <FilesMatch "\.(avif|webp|jpe?g|png|svg)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # fonts never change
+  <FilesMatch "\.woff2$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
