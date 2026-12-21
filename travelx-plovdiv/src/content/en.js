@@ -105,6 +105,8 @@ export default {
       { name: 'Aleksandar Aleksiev', role: 'Business Development Manager, Hotelspoint' },
       // 19.12.2026
       { name: 'Milena Zheleva', role: 'Deputy Mayor for Culture and Tourism, Municipality of Stara Zagora' },
+      // 21.12.2026
+      { name: 'Antoaneta Ignatova', role: 'General Manager, Alexandria Club Hotels' },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore
       { name: 'Vesna Baltina', role: 'Deputy Mayor, Municipality of Burgas', hidden: true },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore

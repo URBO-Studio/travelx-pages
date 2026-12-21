@@ -105,6 +105,8 @@ export default {
       { name: 'Александър Алексиев', role: 'Мениджър бизнес развитие, Hotelspoint' },
       // 19.12.2026
       { name: 'Милена Желева', role: 'Зам.-кмет „Култура и туризъм“, Стара Загора' },
+      // 21.12.2026
+      { name: 'Антоанета Игнатова', role: 'Генерален мениджър, „Александрия Клубни Хотели“' },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore
       { name: 'Весна Балтина', role: 'Заместник-кмет, Община Бургас', hidden: true },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore

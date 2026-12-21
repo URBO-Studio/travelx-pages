@@ -50,6 +50,7 @@ const PHOTOS = [
   { file: 'speaker-photo-41.webp', width: 600, height: 750 }, // Desislava Dimova (19.12.2026)
   { file: 'speaker-photo-8.webp', width: 600, height: 750 }, // Aleksandar Aleksiev
   { file: 'speaker-photo-42.webp', width: 600, height: 750 }, // Milena Zheleva (19.12.2026)
+  { file: 'speaker-photo-43.webp', width: 600, height: 750 }, // Antoaneta Ignatova (21.12.2026)
   { file: 'speaker-photo-3.webp', width: 600, height: 750 }, // Vesna Baltina
   { file: 'speaker-photo-7.webp', width: 600, height: 750 }, // Dinko Todorov
 ]
