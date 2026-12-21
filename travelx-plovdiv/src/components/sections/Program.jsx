@@ -170,8 +170,8 @@ function Slot({ slot, labels }) {
 // a line of its own, then the panellists inline, separated by commas and wrapping naturally.
 // Each person: "Name (Organisation)"; gold labels, white semibold names, light grey organisations.
 function Participants({ slot, labels }) {
-  const { moderator, speaker, panellists = [] } = slot
-  if (!moderator && !speaker && !panellists.length) return null
+  const { moderator, speaker, speakers = [], panellists = [] } = slot
+  if (!moderator && !speaker && !speakers.length && !panellists.length) return null
   const person = (p) => (
     <>
       <span className="font-semibold text-text">{p.name}</span>
@@ -182,6 +182,13 @@ function Participants({ slot, labels }) {
   return (
     <span className="mt-[10px] block space-y-[3px]">
       {speaker && <span className={line}><span className="font-semibold text-gold-500">{labels.speaker}</span> {person(speaker)}</span>}
+      {/* 21.12.2026: several speakers in one slot (the official opening), inline like the panellists */}
+      {speakers.length > 0 && (
+        <span className={line}>
+          <span className="font-semibold text-gold-500">{labels.speakers}</span>{' '}
+          {speakers.map((p, i) => <span key={p.name}>{person(p)}{i < speakers.length - 1 && ', '}</span>)}
+        </span>
+      )}
       {moderator && <span className={line}><span className="font-semibold text-gold-500">{labels.moderator}</span> {person(moderator)}</span>}
       {panellists.length > 0 && (
         <span className={line}>
