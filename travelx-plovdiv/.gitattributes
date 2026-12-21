@@ -1,0 +1,3 @@
+# Files are stored exactly as they are (no line-ending conversion), so a clone builds the same
+# plugin ZIP, byte for byte, as the release.
+* -text
