@@ -108,6 +108,10 @@ export default {
       // 21.12.2026
       { name: 'Антоанета Игнатова', role: 'Генерален мениджър, „Александрия Клубни Хотели“' },
       { name: 'Марина Беглецова', role: 'Регионален мениджър, Booking.com' },
+      { name: 'Лаура Санчес', role: 'Старши мениджър бизнес развитие, Expedia Group' },
+      { name: 'Доц. д-р Петранка Неделчева', role: 'Ръководител на отдел „Експозиционна и международна дейност“, НИМ' },
+      { name: 'Нина Чамова', role: 'Генерален мениджър, Сънтурс; мениджър бизнес развитие, Wave Resort' },
+      { name: 'Анна Божкова', role: 'Член на Управителния съвет на BUBSPA; генерален мениджър на хотели „Арте“ и „Кашмир“' },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore
       { name: 'Весна Балтина', role: 'Заместник-кмет, Община Бургас', hidden: true },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore

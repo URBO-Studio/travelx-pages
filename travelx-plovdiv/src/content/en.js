@@ -108,6 +108,10 @@ export default {
       // 21.12.2026
       { name: 'Antoaneta Ignatova', role: 'General Manager, Alexandria Club Hotels' },
       { name: 'Marina Begletsova', role: 'Regional Manager, Booking.com' },
+      { name: 'Laura Sanchez', role: 'Senior Business Development Manager, Expedia Group' },
+      { name: 'Assoc. Prof. Dr. Petranka Nedelcheva', role: 'Head of Exhibitions and International Activities, National Museum of History' },
+      { name: 'Nina Chamova', role: 'General Manager, Suntours; Business Development Manager, Wave Resort' },
+      { name: 'Anna Bozhkova', role: 'Member of the Management Board, BUBSPA; General Manager, Arte and Kashmir hotels' },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore
       { name: 'Vesna Baltina', role: 'Deputy Mayor, Municipality of Burgas', hidden: true },
       // TEMPORARILY HIDDEN (10.12.2026): not shown anywhere on the page; remove hidden: true to restore

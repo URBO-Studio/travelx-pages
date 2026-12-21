@@ -52,6 +52,10 @@ const PHOTOS = [
   { file: 'speaker-photo-42.webp', width: 600, height: 750 }, // Milena Zheleva (19.12.2026)
   { file: 'speaker-photo-43.webp', width: 600, height: 750 }, // Antoaneta Ignatova (21.12.2026)
   { file: 'speaker-photo-44.webp', width: 600, height: 750 }, // Marina Begletsova (21.12.2026)
+  { file: 'speaker-photo-45.webp', width: 600, height: 750 }, // Laura Sanchez (21.12.2026)
+  null, // Petranka Nedelcheva (21.12.2026): no photo yet, the card keeps the silhouette
+  { file: 'speaker-photo-46.webp', width: 600, height: 750 }, // Nina Chamova (21.12.2026)
+  { file: 'speaker-photo-47.webp', width: 600, height: 750 }, // Anna Bozhkova (21.12.2026)
   { file: 'speaker-photo-3.webp', width: 600, height: 750 }, // Vesna Baltina
   { file: 'speaker-photo-7.webp', width: 600, height: 750 }, // Dinko Todorov
 ]
