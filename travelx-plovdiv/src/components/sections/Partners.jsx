@@ -37,6 +37,9 @@ const LOGOS = [
   // 15.12.2026: Best Western Premier (replaces the plain Best Western logo the same day), from the logo
   // supplied: dark background removed, the white BWP letters cut out of the oval; links to the Plovdiv Hills hotel
   { file: 'partner-best-western-premier.png', href: 'https://www.bestwestern.com/en_US/book/hotels-in-plovdiv/best-western-premier-plovdiv-hills/propertyCode.77728.html', alt: 'Best Western Premier', width: 302, height: 228, h: 64, hm: 50 },
+  // 21.12.2026: from the logos supplied (already transparent), trimmed; no href until an address is confirmed
+  { file: 'partner-villa-flavia.png', alt: 'Villa Flavia Boutique Hotel', width: 600, height: 238, h: 48, hm: 38 },
+  { file: 'partner-creato-solutions.png', alt: 'Creato Solutions', width: 600, height: 156, h: 39, hm: 30 },
 ]
 
 // 16.12.2026: three groups, each under a small gold uppercase label like the main media partner's,

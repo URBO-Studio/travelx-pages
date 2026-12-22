@@ -50,6 +50,15 @@ const PHOTOS = [
   { file: 'speaker-photo-41.webp', width: 600, height: 750 }, // Desislava Dimova (19.12.2026)
   { file: 'speaker-photo-8.webp', width: 600, height: 750 }, // Aleksandar Aleksiev
   { file: 'speaker-photo-42.webp', width: 600, height: 750 }, // Milena Zheleva (19.12.2026)
+  { file: 'speaker-photo-43.webp', width: 600, height: 750 }, // Antoaneta Ignatova (21.12.2026)
+  { file: 'speaker-photo-44.webp', width: 600, height: 750 }, // Marina Begletsova (21.12.2026)
+  { file: 'speaker-photo-45.webp', width: 600, height: 750 }, // Laura Sanchez (21.12.2026)
+  { file: 'speaker-photo-46.webp', width: 600, height: 750 }, // Petranka Nedelcheva (21.12.2026)
+  { file: 'speaker-photo-51.webp', width: 600, height: 750 }, // Nina Chamova (21.12.2026)
+  { file: 'speaker-photo-47.webp', width: 600, height: 750 }, // Anna Bozhkova (21.12.2026)
+  { file: 'speaker-photo-49.webp', width: 600, height: 750 }, // Petya Rusinova (21.12.2026)
+  { file: 'speaker-photo-50.webp', width: 600, height: 750 }, // Anita Velinova (21.12.2026)
+  { file: 'speaker-photo-48.webp', width: 600, height: 750 }, // Nedim Jasic (21.12.2026)
   { file: 'speaker-photo-3.webp', width: 600, height: 750 }, // Vesna Baltina
   { file: 'speaker-photo-7.webp', width: 600, height: 750 }, // Dinko Todorov
 ]
