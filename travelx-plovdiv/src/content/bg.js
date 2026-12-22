@@ -358,6 +358,7 @@ export default {
               { name: 'Дончо Дончев', org: 'AI4BG' },
               { name: 'Шакир Ахмедов', org: 'OmniChannel' },
               { name: 'Петя Русинова, PMP', org: 'Visa' },
+              { name: 'Стефан Карапанчев', org: 'Anstea Synergy | Exely' },
             ],
             title: 'AI променя начина, по който пътуваме. Какво означава това за бизнеса?',
             desc: 'AI вече влияе върху това кои дестинации туристите откриват, как планират пътуванията си и какво резервират. Как туристическият бизнес и публичният сектор могат да запазят видимостта си и да достигат до пътуващите, когато AI все по-често участва в избора им?',
@@ -407,7 +408,9 @@ export default {
     // descriptions are a translation for approval. No time yet, so the host is shown
     cards: [
       {
-        host: 'Анита Велинова, Exely',
+        // 22.12.2026: Stefan Karapanchev joins Anita Velinova (Dragostina). The card splits the host at the first
+        // comma, so this shows one name per line, the company after the second, and the titles stay level
+        host: 'Анита Велинова, Стефан Карапанчев, Exely',
         title: 'Всичко се променя, а всъщност нищо не се променя: новият наръчник на хотелиера за успех през 2027 г.',
         photo: 'masterclass-exely',
         desc: [
