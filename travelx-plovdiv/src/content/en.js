@@ -358,6 +358,7 @@ export default {
               { name: 'Doncho Donchev', org: 'AI4BG' },
               { name: 'Shakir Ahmedov', org: 'OmniChannel' },
               { name: 'Petya Rusinova, PMP', org: 'Visa' },
+              { name: 'Stefan Karapanchev', org: 'Anstea Synergy | Exely' },
             ],
             title: 'AI Is Changing Travel. How Does It Affect the Industry?',
             desc: 'AI already influences which destinations travellers discover, how they plan their trips and what they book. How can tourism businesses and the public sector stay visible and reach travellers when AI increasingly takes part in their choices?',
@@ -406,7 +407,9 @@ export default {
     // 01.12.2026: the first two masterclasses, text as supplied; no time yet, so the host is shown
     cards: [
       {
-        host: 'Anita Velinova, Exely',
+        // 22.12.2026: Stefan Karapanchev joins Anita Velinova (Dragostina). The card splits the host at the first
+        // comma, so this shows one name per line, the company after the second, and the titles stay level
+        host: 'Anita Velinova, Stefan Karapanchev, Exely',
         title: 'Everything Changes, Yet Nothing Really Does: The New Hotelier’s Playbook for Success in 2027',
         photo: 'masterclass-exely',
         desc: [

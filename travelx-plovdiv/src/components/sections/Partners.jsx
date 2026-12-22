@@ -40,6 +40,8 @@ const LOGOS = [
   // 21.12.2026: from the logos supplied (already transparent), trimmed; no href until an address is confirmed
   { file: 'partner-villa-flavia.png', alt: 'Villa Flavia Boutique Hotel', width: 600, height: 238, h: 48, hm: 38 },
   { file: 'partner-creato-solutions.png', alt: 'Creato Solutions', width: 600, height: 156, h: 39, hm: 30 },
+  // 22.12.2026: OmniChannel (Dragostina); logo and address from the company's own site, omnichannel.bg
+  { file: 'partner-omnichannel.svg', href: 'https://omnichannel.bg/', alt: 'OmniChannel', width: 165, height: 30, h: 32, hm: 25 },
 ]
 
 // 16.12.2026: three groups, each under a small gold uppercase label like the main media partner's,
