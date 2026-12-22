@@ -114,7 +114,6 @@ export default {
       { name: 'Anna Bozhkova', role: 'Member of the Management Board, BUBSPA; General Manager, Arte and Kashmir hotels' },
       { name: 'Petya Rusinova', role: 'Senior Manager, Payment Solutions, Visa' },
       { name: 'Anita Velinova', role: 'Managing Partner and Co-founder, Anstea Synergy | Exely' },
-      { name: 'Nedim Jašić', role: 'Senior Project Specialist, UN Tourism' },
       // shown again 21.12.2026 (hidden since 10.12.2026): both are on the current program
       { name: 'Vesna Baltina', role: 'Deputy Mayor, Municipality of Burgas' },
       { name: 'Dinko Todorov', role: 'Co-founder and CEO, Hotelspoint' },
@@ -253,8 +252,8 @@ export default {
             time: '12:15 – 13:15',
             kind: 'Panel 2',
             panellists: [
+              { name: 'Dr. Ilin Dimitrov', org: 'Minister of Tourism, Republic of Bulgaria' },
               { name: 'Dr. Daniela Stoeva', org: 'ABTTA / ECTAA' },
-              { name: 'Dr. Ilin Dimitrov', org: 'Ministry of Tourism' },
             ],
             title: 'The European Traveller Is Changing. Are We?',
             desc: 'Is the modern traveller changing? Their choices, spending, preferred markets, seasonality and booking patterns.',
@@ -268,7 +267,6 @@ export default {
               { name: 'Svetoslav Georgiev', org: 'Hotel.One' },
               { name: 'Georgi Penchev', org: 'World Bank' },
               { name: 'Martin Bakardzhiev', org: 'Visa' },
-              { name: 'Nedim Jašić', org: 'UN Tourism' },
             ],
             title: 'The Data Language of a Destination: You Can’t Manage What You Don’t Measure',
             desc: 'Can tourism be managed effectively without a common data framework? The panel will explore how consistent data collection, comparable indicators and connected analysis can improve decisions and the development of the tourism product.',
