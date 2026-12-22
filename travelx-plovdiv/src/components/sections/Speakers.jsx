@@ -58,7 +58,6 @@ const PHOTOS = [
   { file: 'speaker-photo-47.webp', width: 600, height: 750 }, // Anna Bozhkova (21.12.2026)
   { file: 'speaker-photo-49.webp', width: 600, height: 750 }, // Petya Rusinova (21.12.2026)
   { file: 'speaker-photo-50.webp', width: 600, height: 750 }, // Anita Velinova (21.12.2026)
-  { file: 'speaker-photo-48.webp', width: 600, height: 750 }, // Nedim Jasic (21.12.2026)
   { file: 'speaker-photo-3.webp', width: 600, height: 750 }, // Vesna Baltina
   { file: 'speaker-photo-7.webp', width: 600, height: 750 }, // Dinko Todorov
 ]
