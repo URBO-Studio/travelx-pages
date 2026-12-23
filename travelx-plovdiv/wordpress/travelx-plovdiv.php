@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       TravelX Plovdiv
  * Description:       Publishes the TravelX Conference 2027 page (Plovdiv, 13–15 January 2027) as a static page at /plovdiv/ (Bulgarian at /plovdiv/bg/) and prerenders it when a visitor hovers a link to it.
- * Version:           2.3.5
+ * Version:           2.3.6
  * Requires at least: 6.8
  * Requires PHP:      7.4
  * Author:            URBO Studio
@@ -32,7 +32,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const TXPV_VERSION = '2.3.5'; // 2.3.5 (22.12.2026): OmniChannel sponsor logo, Stefan Karapanchev in Panel 9 and the Exely masterclass. 2.3.4 (22.12.2026): Panel 2 order and minister title, Nedim Jasic removed. 2.3.3 (22.12.2026): 21.12 program, new speakers and sponsors. 2.3.2 (19.12.2026): Bulk mapping of typed names, the shared secret's replacement, the site security check
+const TXPV_VERSION = '2.3.6'; // 2.3.6 (23.12.2026): Nedim Jasic's speaker card back (not on the program), Julie Sloan in Panel 10, Vesna Baltina's full title. 2.3.5 (22.12.2026): OmniChannel sponsor logo, Stefan Karapanchev in Panel 9 and the Exely masterclass. 2.3.4 (22.12.2026): Panel 2 order and minister title, Nedim Jasic removed. 2.3.3 (22.12.2026): 21.12 program, new speakers and sponsors. 2.3.2 (19.12.2026): Bulk mapping of typed names, the shared secret's replacement, the site security check
 const TXPV_SLUG    = 'plovdiv';
 const TXPV_MARKER  = '.travelx-plovdiv';
 

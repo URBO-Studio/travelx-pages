@@ -114,9 +114,13 @@ export default {
       { name: 'Anna Bozhkova', role: 'Member of the Management Board, BUBSPA; General Manager, Arte and Kashmir hotels' },
       { name: 'Petya Rusinova', role: 'Senior Manager, Payment Solutions, Visa' },
       { name: 'Anita Velinova', role: 'Managing Partner and Co-founder, Anstea Synergy | Exely' },
+      // 23.12.2026 (Vladi): the card is back, but he stays off the program
+      { name: 'Nedim Jašić', role: 'Senior Project Specialist, UN Tourism' },
       // shown again 21.12.2026 (hidden since 10.12.2026): both are on the current program
-      { name: 'Vesna Baltina', role: 'Deputy Mayor, Municipality of Burgas' },
+      { name: 'Vesna Baltina', role: 'Deputy Mayor for Strategic Development and Ecology, Digitalisation and Climate Change Adaptation, Municipality of Burgas' },
       { name: 'Dinko Todorov', role: 'Co-founder and CEO, Hotelspoint' },
+      // 23.12.2026
+      { name: 'Julie Sloan', role: 'Consultant, Gastronomy Tourism and Sustainable Destination Development' },
     ],
   },
   topics: {
@@ -371,6 +375,7 @@ export default {
               { name: 'Natalia Gadzheva', org: 'Dragomir Winery' },
               { name: 'Chef Hugues Boutin', org: 'Culinary Arts Institute (CAI) at Varna University of Management (VUM)' },
               { name: 'Kostadin Shankov', org: 'Filibeliyski Maystorlatsi Association' },
+              { name: 'Julie Sloan', org: 'Gastronomy Tourism Consultant' },
             ],
             title: 'Flavours That Tell a Story',
             desc: 'How can food, wine and local culinary traditions become a recognisable part of Bulgaria’s identity and a powerful reason to discover the country through its regions, culture and people?',
