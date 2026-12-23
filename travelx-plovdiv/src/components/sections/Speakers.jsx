@@ -63,6 +63,7 @@ const PHOTOS = [
   { file: 'speaker-photo-7.webp', width: 600, height: 750 }, // Dinko Todorov
   { file: 'speaker-photo-52.webp', width: 600, height: 750 }, // Julie Sloan (23.12.2026)
   { file: 'speaker-photo-53.webp', width: 600, height: 750 }, // Kliment Yonchev (23.12.2026)
+  { file: 'speaker-photo-54.webp', width: 600, height: 750 }, // Sirma Ivanova (23.12.2026)
 ]
 
 // the first row (desktop) / the carousel (tablets, phones); the rest sit in rows below

@@ -122,6 +122,7 @@ export default {
       // 23.12.2026
       { name: 'Julie Sloan', role: 'Consultant, Gastronomy Tourism and Sustainable Destination Development' },
       { name: 'Kliment Yonchev', role: 'CEO, Key Academy and Aniventure Comic Con' },
+      { name: 'Sirma Ivanova', role: 'Founder, Places You Will Love; Visitor and Guest Experience Consultant for Destinations and Hotels' },
     ],
   },
   topics: {
