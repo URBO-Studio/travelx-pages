@@ -42,6 +42,8 @@ const LOGOS = [
   { file: 'partner-creato-solutions.png', alt: 'Creato Solutions', width: 600, height: 156, h: 39, hm: 30 },
   // 22.12.2026: OmniChannel (Dragostina); logo and address from the company's own site, omnichannel.bg
   { file: 'partner-omnichannel.svg', href: 'https://omnichannel.bg/', alt: 'OmniChannel', width: 165, height: 30, h: 32, hm: 25 },
+  // 23.12.2026: El Gastro (Vladi). The green disc behind the hat and fork is cut out, so the emblem survives the grey filter
+  { file: 'partner-el-gastro.png', alt: 'El Gastro', width: 600, height: 143, h: 37, hm: 29 },
 ]
 
 // 16.12.2026: three groups, each under a small gold uppercase label like the main media partner's,

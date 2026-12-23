@@ -121,6 +121,7 @@ export default {
       { name: 'Динко Тодоров', role: 'Съосновател и CEO, Hotelspoint' },
       // 23.12.2026
       { name: 'Джули Слоун', role: 'Консултант по гастрономически туризъм и устойчиво развитие на дестинации' },
+      { name: 'Климент Йончев', role: 'CEO, Key Academy и Aniventure Comic Con' },
     ],
   },
   topics: {
